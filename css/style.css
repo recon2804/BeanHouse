@@ -76,6 +76,13 @@ body {
     color: var(--heading-color);
 }
 
+#hamburger-menu {
+    border: none;
+    background-color: var(--background-colors);
+    cursor: pointer;
+    display: none;
+}
+
 /* Hero section */
 .hero-card {
     display: grid;
@@ -216,4 +223,40 @@ footer {
     color: #c9b9af
 }
 
-/* Responsive */
+/* Tablet: 769px to 1024px */
+@media (769px <= width <= 1024px) {
+    .product-card-template {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile: 768px and below */
+@media (width <= 768px) {
+    nav {
+        display: none;
+    }
+
+    .h1-headings {
+        font-family: "Playfair Display", serif;
+        font-size: 36px;
+        color: var(--heading-color);
+    }
+    
+    .h2-headings {
+        font-family: "Playfair Display", serif;
+        font-size: 28px;
+        color: var(--heading-color);
+    }
+    
+    .header-section {
+        justify-content: space-evenly;
+    }
+
+    #hamburger-menu {
+        display: block;
+    }
+
+    .product-card-template {
+        grid-template-columns: 1fr;
+    }
+}
