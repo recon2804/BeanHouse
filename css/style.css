@@ -83,6 +83,10 @@ body {
     display: none;
 }
 
+#mobile-nav {
+    display: none;
+}
+
 /* Hero section */
 .hero-card {
     display: grid;
@@ -256,7 +260,55 @@ footer {
         display: block;
     }
 
+    #mobile-nav {
+        display: none;
+        background-color: #795945;
+        padding: 8px;
+        text-align: center;
+        z-index: 100;
+    }
+
+    .close-button {
+        position: absolute;
+        right: 50px;
+        border: none;
+        padding: 4px;
+        background-color: #795945;
+        color: #fff;
+        font-weight: 700;
+        cursor: pointer;
+    }
+
+    #mobile-nav a {
+        color: #fff;
+        line-height: 28px;
+    }
+
+    .hero-card {
+        display: block;
+    }
+
+    .hero-card-image {
+        display: none;
+    }
+
     .product-card-template {
         grid-template-columns: 1fr;
+    }
+
+    .our-story-img {
+        display: none;
+    }
+
+    .our-story-template {
+        display: block;
+    }
+
+    .contact-section {
+        display: block;
+    }
+
+    .contact-info {
+        margin-top: 8px;
     }
 }
