@@ -64,6 +64,17 @@ body {
     margin: 0 16px;
 }
 
+.logo {
+    height: 50px;
+}
+
+.logo p {
+    color: #000;
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
 .page-navigation {
     display: flex;
     justify-content: center;
@@ -106,18 +117,25 @@ body {
     padding: 16px;
 }
 
+.hero-card-content p {
+    margin-bottom: 20px;
+}
+
 .primary-button {
+    display: flex;
     padding: 8px;
     border-radius: var(--buttons-radius);
     border: none;
     background-color: var(--buttons-background);
     font-size: 18px;
-    width: 100%;
+    justify-content: stretch;
     cursor: pointer;
     color: #fff;
+    justify-content: center;
 }
 
 .primary-button:hover {
+    cursor: pointer;
     background-color: #fff;
     color: var(--buttons-background);
 }
@@ -306,7 +324,7 @@ footer {
     }
 
     .our-story-img {
-        display: none;
+        display: block;
     }
 
     .our-story-template {
