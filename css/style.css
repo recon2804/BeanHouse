@@ -76,6 +76,12 @@ body {
     color: var(--heading-color);
 }
 
+.page-navigation li a:hover {
+    text-decoration: underline;
+    color: var(--buttons-background);
+    font-weight: 700;
+}
+
 #hamburger-menu {
     border: none;
     background-color: var(--background-colors);
@@ -93,8 +99,6 @@ body {
     grid-template-columns: 50% 50%;
     background-color: var(--secondary-background);
     align-items: center;
-    line-height: 32px;
-    max-height: 336px;
     overflow: hidden;
 }
 
@@ -104,16 +108,18 @@ body {
 
 .primary-button {
     padding: 8px;
-    border-radius: 4px;
+    border-radius: var(--buttons-radius);
     border: none;
     background-color: var(--buttons-background);
     font-size: 18px;
     width: 100%;
     cursor: pointer;
+    color: #fff;
 }
 
-.primary-button a {
-    color: #fff;
+.primary-button:hover {
+    background-color: #fff;
+    color: var(--buttons-background);
 }
 
 .hero-card-image {
@@ -228,14 +234,14 @@ footer {
 }
 
 /* Tablet: 769px to 1024px */
-@media (769px <= width <= 1024px) {
+@media (768px <= width <= 1023px) {
     .product-card-template {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 /* Mobile: 768px and below */
-@media (width <= 768px) {
+@media (width <= 767px) {
     nav {
         display: none;
     }
@@ -270,6 +276,7 @@ footer {
 
     .close-button {
         position: absolute;
+        border-radius: var(--buttons-radius);
         right: 50px;
         border: none;
         padding: 4px;
@@ -286,10 +293,12 @@ footer {
 
     .hero-card {
         display: block;
+        max-height: 500px;
     }
 
     .hero-card-image {
-        display: none;
+        width: 100%;
+        margin: 0 auto;
     }
 
     .product-card-template {

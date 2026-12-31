@@ -1,7 +1,6 @@
 // === Hamburger menu === //
 const hamburger = document.getElementById("hamburger-menu")
 const mobileNav = document.getElementById("mobile-nav")
-const closeButton = document.querySelector(".close-button")
 
 const renderMobileNav = () => {
     mobileNav.innerHTML =""

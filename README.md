@@ -24,11 +24,12 @@ Responzivní landingpage pro lokální kavárnu.
 ## 📂 Struktura projektu
 ```text
 ├── assets/
-│   └── images/      # Obrázky produktů (SVG)
+│   └── images/      # Obrázky produktů (PNG)
 ├── index.html       # Hlavní HTML soubor
 ├── css/
 |   └── style.css    # Styly
-└── script.js        # Logika ovládání hamburger menu
+├── js/
+└── main.js        # Logika ovládání hamburger menu
 
 ## 👤 Autor
 - **Recon2804** – [GitHub](https://github.com/recon2804)
